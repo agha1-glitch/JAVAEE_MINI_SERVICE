@@ -1,0 +1,21 @@
+/* Artikel Modal Erweiterung */
+#artikel-modal img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#artikel-modal h2 {
+  margin-bottom: 10px;
+}
+
+#artikel-modal p {
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+#artikel-modal span {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  opacity: 0.8;
+}

@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Plattform</title>
+  <link rel="stylesheet" href="./css/styleHomePage.css">
+  <link rel="stylesheet" href="./css/Artikelerstellen.css">
+  <link rel="stylesheet" href="./css/Modalartikel.css" >
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">ServiceHub</div>
+  <div class="search-bar">
+    <input type="text" placeholder="Suche nach Services oder Personen...">
+  </div>
+  <div class="profile">👤</div>
+</header>
+
+<main class="content">
+
+  <!-- SERVICES -->
+  <div class="section">
+    <h2>Services</h2>
+    <div class="card-grid" id="services-container">
+      <article class="card">
+        <img src="https://imgs.search.brave.com/O9zJHW6m9xBUjQmZBIacQR4sQ2CbStPZzguYLoq_LXY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTY1/NzY3NzQ4L2RlL2Zv/dG8vc3RhcGVsLW1p/dC1iaWxkZXIuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPWxY/b0hRb1NzMXRxMV90/Q3lYckVyYjlpUlU2/SkJraWQ0YTB1alR6/YW9RSFU9" alt="Webdesign">
+        <h3>Webdesign</h3>
+        <p>Ich erstelle moderne Webseiten</p>
+        <span>📞 0152 123456</span>
+        <span>💰 500€</span>
+        <span>📍 Essen</span>
+      </article>
+
+      <article class="card">
+        <img src="https://imgs.search.brave.com/O9zJHW6m9xBUjQmZBIacQR4sQ2CbStPZzguYLoq_LXY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTY1/NzY3NzQ4L2RlL2Zv/dG8vc3RhcGVsLW1p/dC1iaWxkZXIuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPWxY/b0hRb1NzMXRxMV90/Q3lYckVyYjlpUlU2/SkJraWQ0YTB1alR6/YW9RSFU9" alt="Nachhilfe">
+        <h3>Nachhilfe</h3>
+        <p>Mathe & Englisch Hilfe</p>
+        <span>📞 0176 987654</span>
+        <span>💰 20€/h</span>
+        <span>📍 Bochum</span>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- PERSONEN -->
+  <div class="section">
+    <h2>Anbieter</h2>
+    <div class="card-grid" id="anbieter-container">
+
+      <article class="card">
+        <img src="https://imgs.search.brave.com/O9zJHW6m9xBUjQmZBIacQR4sQ2CbStPZzguYLoq_LXY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTY1/NzY3NzQ4L2RlL2Zv/dG8vc3RhcGVsLW1p/dC1iaWxkZXIuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPWxY/b0hRb1NzMXRxMV90/Q3lYckVyYjlpUlU2/SkJraWQ0YTB1alR6/YW9RSFU9" alt="Max Mustermann">
+        <h3>Max Mustermann</h3>
+        <p>Verfügbar am Wochenende</p>
+        <span>📞 0151 222333</span>
+        <span>💰 15€/h</span>
+        <span>📍 Dortmund</span>
+      </article>
+
+      <article class="card">
+        <img src="https://imgs.search.brave.com/O9zJHW6m9xBUjQmZBIacQR4sQ2CbStPZzguYLoq_LXY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTY1/NzY3NzQ4L2RlL2Zv/dG8vc3RhcGVsLW1p/dC1iaWxkZXIuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPWxY/b0hRb1NzMXRxMV90/Q3lYckVyYjlpUlU2/SkJraWQ0YTB1alR6/YW9RSFU9" alt="Anna Schmidt">
+        <h3>Anna Schmidt</h3>
+        <p>Teilzeit verfügbar</p>
+        <span>📞 0160 444555</span>
+        <span>💰 18€/h</span>
+        <span>📍 Duisburg</span>
+      </article>
+
+    </div>
+  </div>
+
+</main>
+<div id="profile-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal" class="close">&times;</span>
+
+    <h2>Profil</h2>
+
+    <p><strong>Vorname:</strong> <span id="m-vorname"></span></p>
+    <p><strong>Nachname:</strong> <span id="m-nachname"></span></p>
+    <p><strong>Email:</strong> <span id="m-email"></span></p>
+    <p><strong>Passwort:</strong> <span id="m-passwort"></span></p>
+    <p><strong>Typ:</strong> <span id="m-typ"></span></p>
+    <br>
+    <br>
+
+    <p>Artikel Erstellen:</p>
+    <button class="create-btn primary" id="artikelErstellen">+ Artikel erstellen</button>
+
+  </div>
+
+
+</div>
+<div id="artikel-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-artikel-modal" class="close">&times;</span>
+
+    <img id="a-bild" src="" style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+    <h2 id="a-name"></h2>
+    <p id="a-beschreibung"></p>
+
+    <span id="a-telefon"></span><br>
+    <span id="a-preis"></span><br>
+    <span id="a-ort"></span>
+  </div>
+</div>
+<script src="./js/Homepage.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrieren</title>
+    <link rel="stylesheet" href="./css/styleReg.css">
+</head>
+<body>
+
+<div class="container">
+    <form class="register-form">
+        <h2>Registrieren</h2>
+
+        <div class="input-group">
+            <label>Vorname</label>
+            <input type="text" placeholder="Vorname" required >
+        </div>
+
+        <div class="input-group">
+            <label>Nachname</label>
+            <input type="text" placeholder="Nachname" required >
+        </div>
+
+        <div class="input-group">
+            <label>E-Mail</label>
+            <input type="email" placeholder="E-Mail" required >
+        </div>
+        <div class="input-group">
+            <label>Passwort</label>
+        <input type="password" name="passwort" placeholder="Passwort" required>
+        </div>
+
+        <div class="input-group">
+            <label>Account-Typ</label>
+            <select required>
+                <option value="">Bitte wählen</option>
+                <option value="kaeufer">Käufer</option>
+                <option value="verkaeufer">Verkäufer</option>
+            </select>
+        </div>
+
+        <button type="submit">Registrieren</button>
+
+        <p class="login-link">Schon ein Konto? <a href="login.html">Login</a></p>
+    </form>
+</div>
+
+<script src="./js/Register.js"></script>
+</body>
+</html>
